@@ -1,3 +1,5 @@
+
+
 # wxpay
 
 微信支付Golang sdk v2版
@@ -66,5 +68,5 @@ cfg := &wxpay.Config{
 		ServerAddr: "127.0.0.1",         // 当前服务器ip地址
 	}
 
-codeURL, err := wxpay.NativeTrade(cfg, "扫码支付测试", "100000000001")
+codeURL, err := wxpay.NativeTrade(cfg, "扫码支付测试", "100000000001", 1)
 ```
